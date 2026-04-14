@@ -160595,34 +160595,35 @@
         <oboInOwl:hasAlternativeId>CHEBI:47331</oboInOwl:hasAlternativeId>
         <oboInOwl:hasDbXref>cas:18323-44-9</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>drugbank:DB01190</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>drugcentral:678</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>hmdb:HMDB0015321</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>kegg.compound:C06914</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>kegg.compound:C13684</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>kegg.drug:D00277</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>kegg.drug:D02132</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>pdb-ccd:CLY</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>pubmed:11691576</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>pubmed:18695329</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>pubmed:24310902</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>reaxys:5624049</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>wikipedia.en:Clindamycin</oboInOwl:hasDbXref>
-        <oboInOwl:hasExactSynonym>methyl 7-chloro-6,7,8-trideoxy-6-({[(2S,4R)-1-methyl-4-propylpyrrolidin-2-yl]carbonyl}amino)-1-thio-D-glycero-alpha-D-galacto-octopyranoside</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>methyl 7-chloro-6,7,8-trideoxy-6-{[(4R)-1-methyl-4-propyl-L-prolyl]amino}-1-thio-L-threo-alpha-D-galacto-octopyranoside</oboInOwl:hasExactSynonym>
         <oboInOwl:hasOBONamespace>chebi_ontology</oboInOwl:hasOBONamespace>
-        <oboInOwl:hasRelatedSynonym>7(S)-Chloro-7-deoxylincomycin</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>7(S)-chloro-7-deoxylincomycin</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>7-CDL</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>7-deoxy-7(S)-chlorolincomycin</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Cleocin (TN)</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Clindamycin</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Methyl 7-chloro-6,7,8-trideoxy-6-(1-methyl-trans-4-propyl-L-2-pyrrolidinecarboxamido)-1-thio-L-threo-alpha-D-galacto-octopyranoside</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>methyl 7-chloro-6,7,8-trideoxy-6-({[(2S,4R)-1-methyl-4-propylpyrrolidin-2-yl]carbonyl}amino)-1-thio-D-glycero-alpha-D-galacto-octopyranoside</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>methyl 7-chloro-6,7,8-trideoxy-6-{[(4R)-1-methyl-4-propyl-L-prolyl]amino}-1-thio-L-threo-alpha-D-galacto-octopyranoside</oboInOwl:hasRelatedSynonym>
         <oboInOwl:id>CHEBI:3745</oboInOwl:id>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/chebi/3_STAR"/>
         <rdfs:label>clindamycin</rdfs:label>
         <chemrof:charge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</chemrof:charge>
         <chemrof:generalized_empirical_formula>C18H33ClN2O5S</chemrof:generalized_empirical_formula>
-        <chemrof:inchi_key_string>KDLRVYVGXIQJDK-NOWPCOIGSA-N</chemrof:inchi_key_string>
-        <chemrof:inchi_string>InChI=1S/C18H33ClN2O5S/c1-5-6-10-7-11(21(3)8-10)17(25)20-12(9(2)19)16-14(23)13(22)15(24)18(26-16)27-4/h9-16,18,22-24H,5-8H2,1-4H3,(H,20,25)/t9?,10-,11+,12?,13+,14-,15-,16-,18-/m1/s1</chemrof:inchi_string>
+        <chemrof:inchi_key_string>KDLRVYVGXIQJDK-AWPVFWJPSA-N</chemrof:inchi_key_string>
+        <chemrof:inchi_string>InChI=1S/C18H33ClN2O5S/c1-5-6-10-7-11(21(3)8-10)17(25)20-12(9(2)19)16-14(23)13(22)15(24)18(26-16)27-4/h9-16,18,22-24H,5-8H2,1-4H3,(H,20,25)/t9-,10+,11-,12+,13-,14+,15+,16+,18+/m0/s1</chemrof:inchi_string>
         <chemrof:mass rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">424.991</chemrof:mass>
         <chemrof:monoisotopic_mass rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">424.17987</chemrof:monoisotopic_mass>
-        <chemrof:smiles_string>CCC[C@@H]1C[C@@H](C(=O)NC(C(C)Cl)[C@H]2O[C@H](SC)[C@H](O)[C@@H](O)[C@H]2O)N(C)C1</chemrof:smiles_string>
+        <chemrof:smiles_string>[H][C@]1([C@H](NC(=O)[C@@H]2C[C@@H](CCC)CN2C)[C@H](C)Cl)O[C@H](SC)[C@H](O)[C@@H](O)[C@H]1O</chemrof:smiles_string>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
@@ -160639,6 +160640,12 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>drugcentral:678</owl:annotatedTarget>
+        <oboInOwl:source>drugcentral</oboInOwl:source>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
         <owl:annotatedTarget>hmdb:HMDB0015321</owl:annotatedTarget>
         <oboInOwl:source>hmdb</oboInOwl:source>
     </owl:Axiom>
@@ -160651,20 +160658,14 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>kegg.compound:C13684</owl:annotatedTarget>
-        <oboInOwl:source>kegg.compound</oboInOwl:source>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
         <owl:annotatedTarget>kegg.drug:D00277</owl:annotatedTarget>
         <oboInOwl:source>kegg.drug</oboInOwl:source>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
-        <owl:annotatedTarget>kegg.drug:D02132</owl:annotatedTarget>
-        <oboInOwl:source>kegg.drug</oboInOwl:source>
+        <owl:annotatedTarget>pdb-ccd:CLY</owl:annotatedTarget>
+        <oboInOwl:source>pdb-ccd</oboInOwl:source>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
@@ -160699,14 +160700,14 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget>methyl 7-chloro-6,7,8-trideoxy-6-({[(2S,4R)-1-methyl-4-propylpyrrolidin-2-yl]carbonyl}amino)-1-thio-D-glycero-alpha-D-galacto-octopyranoside</owl:annotatedTarget>
+        <owl:annotatedTarget>methyl 7-chloro-6,7,8-trideoxy-6-{[(4R)-1-methyl-4-propyl-L-prolyl]amino}-1-thio-L-threo-alpha-D-galacto-octopyranoside</owl:annotatedTarget>
         <oboInOwl:hasDbXref>IUPAC</oboInOwl:hasDbXref>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/chebi/IUPAC_NAME"/>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
-        <owl:annotatedTarget>7(S)-Chloro-7-deoxylincomycin</owl:annotatedTarget>
+        <owl:annotatedTarget>7(S)-chloro-7-deoxylincomycin</owl:annotatedTarget>
         <oboInOwl:hasDbXref>chemidplus</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
@@ -160714,6 +160715,12 @@
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
         <owl:annotatedTarget>7-CDL</owl:annotatedTarget>
         <oboInOwl:hasDbXref>chemidplus</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>7-deoxy-7(S)-chlorolincomycin</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>cas</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
@@ -160736,7 +160743,7 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3745"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
-        <owl:annotatedTarget>methyl 7-chloro-6,7,8-trideoxy-6-({[(2S,4R)-1-methyl-4-propylpyrrolidin-2-yl]carbonyl}amino)-1-thio-D-glycero-alpha-D-galacto-octopyranoside</owl:annotatedTarget>
+        <owl:annotatedTarget>methyl 7-chloro-6,7,8-trideoxy-6-{[(4R)-1-methyl-4-propyl-L-prolyl]amino}-1-thio-L-threo-alpha-D-galacto-octopyranoside</owl:annotatedTarget>
         <oboInOwl:hasDbXref>iupac</oboInOwl:hasDbXref>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/chebi/IUPAC_NAME"/>
     </owl:Axiom>
@@ -203806,6 +203813,7 @@
         <oboInOwl:hasOBONamespace>chebi_ontology</oboInOwl:hasOBONamespace>
         <oboInOwl:hasRelatedSynonym>9-fluoro-11beta,17,21-trihydroxypregn-4-ene-3,20-dione</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>9ALPHA-FLUOROCORTISOL</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>9alpha-fluorocortisol</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Fludrocortisone</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fludrocortisona</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fludrocortisone</oboInOwl:hasRelatedSynonym>
@@ -203900,6 +203908,12 @@
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
         <owl:annotatedTarget>9ALPHA-FLUOROCORTISOL</owl:annotatedTarget>
         <oboInOwl:hasDbXref>pdb-ccd</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50885"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>9alpha-fluorocortisol</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>uniprot_ft</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50885"/>
@@ -273223,6 +273237,12 @@
         <owl:annotatedTarget>prednisolone</owl:annotatedTarget>
         <oboInOwl:hasDbXref>chemidplus</oboInOwl:hasDbXref>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/chebi/INN"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8378"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>prednisolone</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>uniprot_ft</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8378"/>
