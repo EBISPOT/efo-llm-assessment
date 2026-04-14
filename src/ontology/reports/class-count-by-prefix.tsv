@@ -16,7 +16,7 @@
 "AfPO"	368
 "BTO"	74
 "MP"	3
-"HP"	2511
+"HP"	2516
 "DOID"	6
 "OGMS"	1
 "HANCESTRO"	321
@@ -25,9 +25,9 @@
 "CL"	728
 "COB"	2
 "CHEBI"	2079
-"OBI"	75
+"OBI"	76
 "IDO"	1
-"MONDO"	16382
+"MONDO"	16503
 "FBbt"	110
 "IAO"	6
 "FBdv"	1
@@ -36,8 +36,8 @@
 "WBls"	1
 "FMA"	9
 "UBERON"	1250
-""	31087
-"GO"	777
+""	31122
+"GO"	778
 "EO"	43
-"OBA"	17441
+"OBA"	17442
 "PATO"	39
