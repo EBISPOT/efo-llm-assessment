@@ -581016,6 +581016,113 @@ see https://github.com/ebispot/efo/issues/1381</efo:reason_for_obsolescence>
     
 
 
+    <!-- http://www.ebi.ac.uk/efo/EFO_5b6645c8_71e4_44c6_930c_bd0353a69fc4 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_5b6645c8_71e4_44c6_930c_bd0353a69fc4">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005002"/>
+        <obo:IAO_0000115>An irreversible enlargement of air-filled airways greater than 1cm in size (known as bullae) within the lung parenchyma, which results from the destruction of alveolar tissue.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">bullous lung disease</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_5b6645c8_71e4_44c6_930c_bd0353a69fc4"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An irreversible enlargement of air-filled airways greater than 1cm in size (known as bullae) within the lung parenchyma, which results from the destruction of alveolar tissue.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:14682599</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:32923201</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_6b0ba5a6_329d_4b83_9f54_130b3dca0d90 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_6b0ba5a6_329d_4b83_9f54_130b3dca0d90">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0001711"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0044970"/>
+        <obo:IAO_0000115>A group of disorders characterized by impaired mitochondrial function leading to combined liver dysfunction and neurological impairment due to defective cellular energy metabolism.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">mitochondrial hepato-encephalopathy</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_6b0ba5a6_329d_4b83_9f54_130b3dca0d90"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A group of disorders characterized by impaired mitochondrial function leading to combined liver dysfunction and neurological impairment due to defective cellular energy metabolism.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:21989389</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_7016c1e8_43c2_488a_9289_787b66ab24b7 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_7016c1e8_43c2_488a_9289_787b66ab24b7">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005027"/>
+        <obo:IAO_0000115>Epilepsy that is refractory to treatment. It is considered drug-resistant epilepsy when the person has failed to become (and stay) seizure free with adequate trials of two antiseizure medications</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MedGen:203330</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>drug resistant epilepsy</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>refractory epilepsy</oboInOwl:hasExactSynonym>
+        <rdfs:label xml:lang="en">dug-resistant epilepsy</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_7016c1e8_43c2_488a_9289_787b66ab24b7"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Epilepsy that is refractory to treatment. It is considered drug-resistant epilepsy when the person has failed to become (and stay) seizure free with adequate trials of two antiseizure medications</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:19889013</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:32795085</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_7016c1e8_43c2_488a_9289_787b66ab24b7"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>drug resistant epilepsy</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:19889013</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_7016c1e8_43c2_488a_9289_787b66ab24b7"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>refractory epilepsy</owl:annotatedTarget>
+        <rdfs:comment>PMID:32795085</rdfs:comment>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_a2e91646_ea66_489b_90e2_8c2bedcc9be2 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_a2e91646_ea66_489b_90e2_8c2bedcc9be2">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0002280"/>
+        <obo:IAO_0000115>An anemia that occurs during pregnancy where the blood&apos;s ability to carry oxygen to both the mother and the developing fetus is restricted.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">prenatal anemia</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_a2e91646_ea66_489b_90e2_8c2bedcc9be2"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An anemia that occurs during pregnancy where the blood&apos;s ability to carry oxygen to both the mother and the developing fetus is restricted.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:10818399</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_fb038c67_7384_4f67_822a_9de53468eef5 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_fb038c67_7384_4f67_822a_9de53468eef5">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0001436"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MONDO_0005015"/>
+        <obo:IAO_0000115>A diabetes caused by pancreas damaged by an overload of iron that causes a greyish skin colour.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MedGen:5492</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>bronzed diabetes</oboInOwl:hasExactSynonym>
+        <rdfs:label xml:lang="en">bronze diabetes</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_fb038c67_7384_4f67_822a_9de53468eef5"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A diabetes caused by pancreas damaged by an overload of iron that causes a greyish skin colour.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:26023548</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_fb038c67_7384_4f67_822a_9de53468eef5"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>bronzed diabetes</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:16537044</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
     <!-- http://www.orpha.net/ORDO/Orphanet_10 -->
 
     <owl:Class rdf:about="http://www.orpha.net/ORDO/Orphanet_10">
@@ -675410,6 +675517,30 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001017</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001017</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
@@ -675446,21 +675577,9 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045376</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045376</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045321</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045321</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000992</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000992</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -675470,27 +675589,15 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001017</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045376</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001017</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045376</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000992</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000992</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     
@@ -677631,5 +677738,5 @@ This annotation property may be replaced with an annotation property from an ext
 
 
 
-<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
 
